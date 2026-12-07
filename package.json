@@ -20,7 +20,13 @@
     "eject": "react-scripts eject"
   },
   "resolutions": {
-    "elliptic": "^6.6.1"
+    "elliptic": "^6.6.1",
+    "cross-spawn@^6.0.0": "6.0.8",
+    "cross-spawn@^6.0.5": "6.0.8",
+    "cross-spawn@^7.0.0": "7.1.1",
+    "cross-spawn@7.0.1": "7.1.1",
+    "tar": "8.0.5",
+    "websocket-driver": "0.8.3"
   },
   "eslintConfig": {
     "extends": "react-app"
