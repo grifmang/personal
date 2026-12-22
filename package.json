@@ -20,7 +20,8 @@
     "eject": "react-scripts eject"
   },
   "resolutions": {
-    "elliptic": "^6.6.1"
+    "elliptic": "^6.6.1",
+    "http-cache-semantics": "4.3.0"
   },
   "eslintConfig": {
     "extends": "react-app"
